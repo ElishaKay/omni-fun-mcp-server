@@ -1,0 +1,25 @@
+{
+  "name": "@omni-fun/mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for Omni.fun — exposes token data, trading info, and bonding curve queries to AI agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "omni-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.7.0",
+    "typescript": "^5.5.0",
+    "@types/node": "^22.0.0"
+  },
+  "keywords": ["mcp", "omni.fun", "memecoin", "defi", "ai-agent"],
+  "license": "MIT"
+}
