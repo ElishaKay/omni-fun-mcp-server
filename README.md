@@ -21,6 +21,10 @@ MCP server for [omni.fun](https://omni.fun) — the multichain memecoin launchpa
 npm install @omni-fun/mcp-server
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/omni-fun-mcp-server).
+
 ## Usage
 
 ### As an MCP server
